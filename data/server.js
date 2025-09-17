@@ -48,7 +48,7 @@ app.post("/api/students", (req, res) => {
   }
 
   const newStudent = {
-    id: Date.now().toString(), // unique id
+    id: Date.now().toString(), // unique i     d
     name,
     age,
     course,
