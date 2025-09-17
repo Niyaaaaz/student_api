@@ -1,0 +1,25 @@
+{
+  "name": "student_api",
+  "version": "1.0.0",
+  "description": "A RESTful API for managing student data",
+  "main": "data/server.js",
+  "scripts": {
+    "start": "node data/server.js",
+    "dev": "nodemon data/server.js"
+  },
+  "keywords": [
+    "api",
+    "student",
+    "express",
+    "backend"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
